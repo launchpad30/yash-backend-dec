@@ -1,0 +1,124 @@
+[
+  {
+    "id": "abd750ae-d122-4c2d-b202-6cee8dae39b0",
+    "slug": "abd750ae-d122-4c2d-b202-6cee8dae39b0",
+    "name": "Vasavi Reddy",
+    "subtitle": "Founder",
+    "subtitleColor": "text-indigo-600",
+    "avatar": "VR",
+    "avatarBg": "bg-indigo-100 text-indigo-700",
+    "contextAnchor": "Regarding: Vasavi Reddy (Founder)",
+    "escrowRoom": "Vasavi Reddy Sprint Room",
+    "lastMessage": "hi",
+    "last_message": "hi",
+    "last_message_at": "2026-10-23T10:44:55.518Z",
+    "messages": [
+      {
+        "id": "msg-1792752295518",
+        "sender": "Lohithalohi",
+        "sender_name": "Lohithalohi",
+        "isSelf": true,
+        "text": "hi",
+        "time": "Just now",
+        "created_at": "2026-10-23T10:44:55.518Z"
+      }
+    ]
+  },
+  {
+    "id": "conv-1793523094576-cxy0bz",
+    "slug": "conv-1793523094576-cxy0bz",
+    "name": "Yash Shinde",
+    "recipientName": "Yash Shinde",
+    "recipientId": "ae3f4297-8fa8-4337-999a-b83aaec2333b",
+    "recipientEmail": "yashshinde13102002@gmail.com",
+    "senderName": "Yash",
+    "senderId": "42637382-5914-48f4-a137-6093a2c696b0",
+    "senderEmail": "helloyash1310@gmail.com",
+    "subtitle": "Builder",
+    "subtitleColor": "text-indigo-600",
+    "avatar": "YS",
+    "avatarBg": "bg-indigo-100 text-indigo-700",
+    "contextAnchor": "",
+    "escrowRoom": "",
+    "lastMessage": "nice meeting u",
+    "last_message": "nice meeting u",
+    "last_message_at": "2026-11-01T08:52:55.570Z",
+    "participants": [
+      {
+        "id": "42637382-5914-48f4-a137-6093a2c696b0",
+        "name": "Yash",
+        "email": "helloyash1310@gmail.com",
+        "role": "Founder",
+        "avatar": "YA",
+        "avatarBg": "bg-emerald-100 text-emerald-800"
+      },
+      {
+        "id": "ae3f4297-8fa8-4337-999a-b83aaec2333b",
+        "name": "Yash Shinde",
+        "email": "yashshinde13102002@gmail.com",
+        "role": "Builder",
+        "avatar": "YA",
+        "avatarBg": "bg-indigo-100 text-indigo-700"
+      }
+    ],
+    "participantIds": [
+      "42637382-5914-48f4-a137-6093a2c696b0",
+      "ae3f4297-8fa8-4337-999a-b83aaec2333b"
+    ],
+    "participantNames": [
+      "yash",
+      "yash shinde"
+    ],
+    "participantEmails": [
+      "helloyash1310@gmail.com",
+      "yashshinde13102002@gmail.com"
+    ],
+    "messages": [
+      {
+        "id": "msg-1793523112204-h0fom",
+        "sender": "Yash",
+        "sender_name": "Yash",
+        "sender_id": "42637382-5914-48f4-a137-6093a2c696b0",
+        "senderId": "42637382-5914-48f4-a137-6093a2c696b0",
+        "sender_email": "helloyash1310@gmail.com",
+        "sender_avatar": "YA",
+        "sender_avatar_url": null,
+        "sender_avatar_bg": "bg-emerald-100 text-emerald-800",
+        "isSelf": true,
+        "text": "HEY YASH FROM Hello yash",
+        "time": "02:21 PM",
+        "created_at": "2026-11-01T08:51:52.205Z"
+      },
+      {
+        "id": "msg-1793523161590-e9f88",
+        "sender": "Yash Shinde",
+        "sender_name": "Yash Shinde",
+        "sender_id": "5e984fb2-5a77-45a5-bcd1-b49d5f48455f",
+        "senderId": "5e984fb2-5a77-45a5-bcd1-b49d5f48455f",
+        "sender_email": "yashshinde13102002@gmail.com",
+        "sender_avatar": "YS",
+        "sender_avatar_url": null,
+        "sender_avatar_bg": null,
+        "isSelf": true,
+        "text": "hi",
+        "time": "02:22 PM",
+        "created_at": "2026-11-01T08:52:41.591Z"
+      },
+      {
+        "id": "msg-1793523175394-a6jha",
+        "sender": "Yash Shinde",
+        "sender_name": "Yash Shinde",
+        "sender_id": "5e984fb2-5a77-45a5-bcd1-b49d5f48455f",
+        "senderId": "5e984fb2-5a77-45a5-bcd1-b49d5f48455f",
+        "sender_email": "yashshinde13102002@gmail.com",
+        "sender_avatar": "YS",
+        "sender_avatar_url": null,
+        "sender_avatar_bg": null,
+        "isSelf": true,
+        "text": "nice meeting u",
+        "time": "02:22 PM",
+        "created_at": "2026-11-01T08:52:55.395Z"
+      }
+    ]
+  }
+]

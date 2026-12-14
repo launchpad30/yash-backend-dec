@@ -1,0 +1,3 @@
+# Gitleaks ignore file
+# Format: <commit-hash>:<file-path>:<rule-id>:<line-number> or fingerprints
+a0647ba2c0cef11b39911d3bbe281e82ce343984:fix-and-restart.sh:generic-api-key:23

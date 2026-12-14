@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+coverage
+tests
+scratch
+.env
+.env.local
+.env.qa
